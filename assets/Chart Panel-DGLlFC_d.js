@@ -1,0 +1,2 @@
+import{xt as e}from"./dist-DelMW65y.js";import{c as t}from"./dist-Bg4HIV38.js";import{i as n}from"./dist-CLIyUOsu.js";e.ordinal(`Jackie Brown`,[`#BAA378`,`#382E1C`,`#C0A172`,`#453823`,`#BAA378`,`#2C2416`]),new n().widget(new t().paletteID(`Jackie Brown`)).target(`target`).columns([`Subject`,`Year 1`,`Year 2`,`Year 3`]).data([[`Geography`,75,68,65],[`English`,45,55,-52],[`Math`,98,92,90],[`Science`,66,60,72]]).title(`Exam Results 2008->10`).legendVisible(!0).render();
+//# sourceMappingURL=Chart Panel-DGLlFC_d.js.map

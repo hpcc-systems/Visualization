@@ -1,0 +1,2 @@
+import{p as e}from"./dist-Bg4HIV38.js";new e().target(`target`).columns([`x`,`y`]).data(Array(200).fill(0).map(e=>[Math.random(),Math.random()])).xAxisType(`linear`).paletteID(`Spectral`).binSize(40).render();
+//# sourceMappingURL=Random Data II-DBQYKbW2.js.map

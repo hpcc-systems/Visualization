@@ -1,0 +1,2 @@
+import{h as e}from"./dist-DelMW65y.js";new e().target(`target`).faChar(``).shape(`square`).image_colorFill(`#ecf0f1`).shape_colorFill(`#3498db`).shape_colorStroke(`#2980b9`).diameter(200).paddingPercent(38).render();
+//# sourceMappingURL=Icon-AioYwbEa.js.map

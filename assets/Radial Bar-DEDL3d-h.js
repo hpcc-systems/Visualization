@@ -1,0 +1,2 @@
+import{y as e}from"./dist-Bg4HIV38.js";new e().target(`target`).columns([`Subject`,`Result`]).data([[`Geography`,75],[`English`,45],[`Math`,98],[`Science`,66]]).valueDomainHigh(100).render();
+//# sourceMappingURL=Radial Bar-DEDL3d-h.js.map

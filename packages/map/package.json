@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/map",
-    "version": "3.10.4",
+    "version": "3.10.5",
     "description": "hpcc-js - Viz Map",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -41,12 +41,12 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "@hpcc-js/api": "^3.7.6",
-        "@hpcc-js/common": "^3.12.4",
-        "@hpcc-js/graph": "^3.14.4",
-        "@hpcc-js/layout": "^3.9.4",
-        "@hpcc-js/other": "^3.9.2",
-        "@hpcc-js/util": "^3.8.3"
+        "@hpcc-js/api": "^3.7.7",
+        "@hpcc-js/common": "^3.12.5",
+        "@hpcc-js/graph": "^3.14.5",
+        "@hpcc-js/layout": "^3.9.5",
+        "@hpcc-js/other": "^3.9.3",
+        "@hpcc-js/util": "^3.8.4"
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.3",

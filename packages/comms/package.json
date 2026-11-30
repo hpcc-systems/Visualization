@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/comms",
-    "version": "3.23.2",
+    "version": "3.23.3",
     "description": "hpcc-js - Communications",
     "type": "module",
     "main": "./dist/node/index.cjs",
@@ -77,7 +77,7 @@
         "wsdl-all": "npm-run-all --aggregate-output -c --serial build --parallel wsdl-*"
     },
     "dependencies": {
-        "@hpcc-js/util": "^3.8.3",
+        "@hpcc-js/util": "^3.8.4",
         "@xmldom/xmldom": "0.9.12",
         "undici": "8.12.4"
     },

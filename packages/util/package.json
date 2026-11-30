@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/util",
-    "version": "3.8.3",
+    "version": "3.8.4",
     "description": "hpcc-js - Utilities",
     "type": "module",
     "main": "./dist/index.umd.cjs",

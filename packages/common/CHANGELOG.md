@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.12.5](https://github.com/hpcc-systems/Visualization/compare/common-v3.12.4...common-v3.12.5) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+
 ## [3.12.4](https://github.com/hpcc-systems/Visualization/compare/common-v3.12.3...common-v3.12.4) (2026-11-16)
 
 

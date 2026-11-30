@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.14.5](https://github.com/hpcc-systems/Visualization/compare/graph-v3.14.4...graph-v3.14.5) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/api bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+    * @hpcc-js/html bumped from ^3.6.6 to ^3.6.7
+    * @hpcc-js/react bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+
 ## [3.14.4](https://github.com/hpcc-systems/Visualization/compare/graph-v3.14.3...graph-v3.14.4) (2026-11-16)
 
 

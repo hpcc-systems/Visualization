@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.11.5](https://github.com/hpcc-systems/Visualization/compare/chart-v3.11.4...chart-v3.11.5) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/api bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+
 ## [3.11.4](https://github.com/hpcc-systems/Visualization/compare/chart-v3.11.3...chart-v3.11.4) (2026-11-16)
 
 

@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/timeline",
-    "version": "3.7.6",
+    "version": "3.7.7",
     "description": "hpcc-js - Viz Timeline",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -39,12 +39,12 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "@hpcc-js/api": "^3.7.6",
-        "@hpcc-js/chart": "^3.11.4",
-        "@hpcc-js/common": "^3.12.4",
-        "@hpcc-js/html": "^3.6.6",
-        "@hpcc-js/layout": "^3.9.4",
-        "@hpcc-js/react": "^3.7.6"
+        "@hpcc-js/api": "^3.7.7",
+        "@hpcc-js/chart": "^3.11.5",
+        "@hpcc-js/common": "^3.12.5",
+        "@hpcc-js/html": "^3.6.7",
+        "@hpcc-js/layout": "^3.9.5",
+        "@hpcc-js/react": "^3.7.7"
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.3",

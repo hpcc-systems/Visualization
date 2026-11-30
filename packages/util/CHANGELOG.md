@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.8.4](https://github.com/hpcc-systems/Visualization/compare/util-v3.8.3...util-v3.8.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* **util:** Dictionary should not see Object.prototype keys ([#4657](https://github.com/hpcc-systems/Visualization/issues/4657)) ([99b456c](https://github.com/hpcc-systems/Visualization/commit/99b456c803da90d3e96e55ee264e9035eb93f237))
+
 ## [3.8.3](https://github.com/hpcc-systems/Visualization/compare/util-v3.8.2...util-v3.8.3) (2026-11-16)
 
 

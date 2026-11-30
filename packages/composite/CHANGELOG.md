@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.8.9](https://github.com/hpcc-systems/Visualization/compare/composite-v3.8.8...composite-v3.8.9) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/api bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/chart bumped from ^3.11.4 to ^3.11.5
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+    * @hpcc-js/dgrid bumped from ^3.11.8 to ^3.11.9
+    * @hpcc-js/form bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/html bumped from ^3.6.6 to ^3.6.7
+    * @hpcc-js/other bumped from ^3.9.2 to ^3.9.3
+    * @hpcc-js/phosphor bumped from ^3.10.6 to ^3.10.7
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+
 ## [3.8.8](https://github.com/hpcc-systems/Visualization/compare/composite-v3.8.7...composite-v3.8.8) (2026-11-16)
 
 

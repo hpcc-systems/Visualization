@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.23.3](https://github.com/hpcc-systems/Visualization/compare/comms-v3.23.2...comms-v3.23.3) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+
 ## [3.23.2](https://github.com/hpcc-systems/Visualization/compare/comms-v3.23.1...comms-v3.23.2) (2026-11-16)
 
 

@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/dgrid",
-    "version": "3.11.8",
+    "version": "3.11.9",
     "description": "hpcc-js - Viz DGrid",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -39,9 +39,9 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "@hpcc-js/common": "^3.12.4",
+        "@hpcc-js/common": "^3.12.5",
         "@hpcc-js/dgrid-shim": "^3.5.14",
-        "@hpcc-js/util": "^3.8.3"
+        "@hpcc-js/util": "^3.8.4"
     },
     "devDependencies": {
         "@hpcc-js/ddl-shim": "^3.5.6",

@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/graph",
-    "version": "3.14.4",
+    "version": "3.14.5",
     "description": "hpcc-js - Viz Graph",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -40,11 +40,11 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "@hpcc-js/api": "^3.7.6",
-        "@hpcc-js/common": "^3.12.4",
-        "@hpcc-js/html": "^3.6.6",
-        "@hpcc-js/react": "^3.7.6",
-        "@hpcc-js/util": "^3.8.3"
+        "@hpcc-js/api": "^3.7.7",
+        "@hpcc-js/common": "^3.12.5",
+        "@hpcc-js/html": "^3.6.7",
+        "@hpcc-js/react": "^3.7.7",
+        "@hpcc-js/util": "^3.8.4"
     },
     "optionalPeerDependencies": {
         "react": ">=17.0.0"

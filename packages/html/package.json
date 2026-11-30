@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/html",
-    "version": "3.6.6",
+    "version": "3.6.7",
     "description": "hpcc-js - Viz HTML",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -39,9 +39,9 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "@hpcc-js/common": "^3.12.4",
-        "@hpcc-js/react": "^3.7.6",
-        "@hpcc-js/util": "^3.8.3"
+        "@hpcc-js/common": "^3.12.5",
+        "@hpcc-js/react": "^3.7.7",
+        "@hpcc-js/util": "^3.8.4"
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.3",

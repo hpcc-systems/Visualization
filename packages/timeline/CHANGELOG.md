@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.7.7](https://github.com/hpcc-systems/Visualization/compare/timeline-v3.7.6...timeline-v3.7.7) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/api bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/chart bumped from ^3.11.4 to ^3.11.5
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+    * @hpcc-js/html bumped from ^3.6.6 to ^3.6.7
+    * @hpcc-js/layout bumped from ^3.9.4 to ^3.9.5
+    * @hpcc-js/react bumped from ^3.7.6 to ^3.7.7
+
 ## [3.7.6](https://github.com/hpcc-systems/Visualization/compare/timeline-v3.7.5...timeline-v3.7.6) (2026-11-16)
 
 

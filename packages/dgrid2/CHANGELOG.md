@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.9.7](https://github.com/hpcc-systems/Visualization/compare/dgrid2-v3.9.6...dgrid2-v3.9.7) (2026-11-30)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+
 ## [3.9.6](https://github.com/hpcc-systems/Visualization/compare/dgrid2-v3.9.5...dgrid2-v3.9.6) (2026-11-16)
 
 

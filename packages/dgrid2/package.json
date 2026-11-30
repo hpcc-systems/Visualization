@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/dgrid2",
-    "version": "3.9.6",
+    "version": "3.9.7",
     "description": "hpcc-js - DGrid2",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -39,8 +39,8 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "@hpcc-js/common": "^3.12.4",
-        "@hpcc-js/util": "^3.8.3"
+        "@hpcc-js/common": "^3.12.5",
+        "@hpcc-js/util": "^3.8.4"
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.3",

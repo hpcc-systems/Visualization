@@ -1,2 +1,0 @@
-import{i as e}from"./dist-DqAZwhIS.js";new e().target(`target`).html(`<div style="border:1px solid red;padding:10px;margin:20px;font-size:24px;">Text in a div!</div>`).render();
-//# sourceMappingURL=Html-C7bxExmB.js.map

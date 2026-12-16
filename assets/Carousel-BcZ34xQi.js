@@ -1,0 +1,2 @@
+import{c as e,h as t,m as n,x as r}from"./dist-2peXnWMY.js";import{r as i}from"./dist-BE9cUo0t.js";var a=[`Subject`,`Year 1`,`Year 2`,`Year 3`],o=[[`Geography`,75,68,65],[`English`,45,55,-52],[`Math`,98,92,90],[`Science`,66,60,72]],s=new i().widgets([new t().columns(a).data(o),new n().columns(a).data(o),new e().columns(a).data(o),new r().columns(a).data(o)]).target(`target`).render(),c=0;setInterval(function(){s.active(++c%4).render()},3e3);
+//# sourceMappingURL=Carousel-BcZ34xQi.js.map

@@ -1,0 +1,2 @@
+import{ut as e}from"./dist-D8W_aaPQ.js";import{l as t}from"./dist-2peXnWMY.js";import{t as n}from"./d3-random-B41tayvf.js";var r=n(200,80),i=n(200,80),a=e(2e3).map(function(){return[r(),i()]});new t().target(`target`).columns([`x`,`y`]).data(a).xAxisType(`linear`).yAxisType(`linear`).contourBandwidth(8).render();
+//# sourceMappingURL=Basic-yHHXZaO5.js.map

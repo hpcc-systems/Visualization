@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.10.7](https://github.com/hpcc-systems/Visualization/compare/phosphor-v3.10.6...phosphor-v3.10.7) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [3.10.6](https://github.com/hpcc-systems/Visualization/compare/phosphor-v3.10.5...phosphor-v3.10.6) (2026-11-16)
 
 

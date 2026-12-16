@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.7.7](https://github.com/hpcc-systems/Visualization/compare/react-v3.7.6...react-v3.7.7) (2026-12-16)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [3.7.6](https://github.com/hpcc-systems/Visualization/compare/react-v3.7.5...react-v3.7.6) (2026-11-16)
 
 

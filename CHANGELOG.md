@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.38.4](https://github.com/hpcc-systems/Visualization/compare/hpcc-js-v3.38.3...hpcc-js-v3.38.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+* **util:** Dictionary should not see Object.prototype keys ([#4657](https://github.com/hpcc-systems/Visualization/issues/4657)) ([99b456c](https://github.com/hpcc-systems/Visualization/commit/99b456c803da90d3e96e55ee264e9035eb93f237))
+
 ## [3.38.3](https://github.com/hpcc-systems/Visualization/compare/hpcc-js-v3.38.2...hpcc-js-v3.38.3) (2026-11-16)
 
 

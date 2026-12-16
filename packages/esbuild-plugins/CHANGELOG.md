@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.13.3](https://github.com/hpcc-systems/Visualization/compare/esbuild-plugins-v1.13.2...esbuild-plugins-v1.13.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+
 ## [1.13.2](https://github.com/hpcc-systems/Visualization/compare/esbuild-plugins-v1.13.1...esbuild-plugins-v1.13.2) (2026-10-25)
 
 

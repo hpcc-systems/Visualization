@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.5.15](https://github.com/hpcc-systems/Visualization/compare/dgrid-shim-v3.5.14...dgrid-shim-v3.5.15) (2026-12-16)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [3.5.14](https://github.com/hpcc-systems/Visualization/compare/dgrid-shim-v3.5.13...dgrid-shim-v3.5.14) (2026-11-16)
 
 

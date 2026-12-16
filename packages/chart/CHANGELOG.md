@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.11.5](https://github.com/hpcc-systems/Visualization/compare/chart-v3.11.4...chart-v3.11.5) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/api bumped from ^3.7.6 to ^3.7.7
+    * @hpcc-js/common bumped from ^3.12.4 to ^3.12.5
+    * @hpcc-js/d3-annotation bumped from ^1.1.3 to ^1.1.4
+    * @hpcc-js/d3-bullet bumped from ^2.1.3 to ^2.1.4
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [3.11.4](https://github.com/hpcc-systems/Visualization/compare/chart-v3.11.3...chart-v3.11.4) (2026-11-16)
 
 

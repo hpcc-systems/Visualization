@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/ddl-shim",
-    "version": "3.5.6",
+    "version": "3.5.7",
     "description": "hpcc-js DDL parser",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -44,7 +44,7 @@
         "ajv": "8.20.0"
     },
     "devDependencies": {
-        "@hpcc-js/vite-plugins": "^1.5.3",
+        "@hpcc-js/vite-plugins": "^1.5.4",
         "ts-json-schema-generator": "2.10.0"
     },
     "repository": {

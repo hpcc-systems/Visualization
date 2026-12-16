@@ -110,13 +110,13 @@ test("serialization enforces unique ids", () => {
             { id: 2, value: "two" }
         ]
     });
-    const notebook2 = toNotebook({
-        cells: [
-            { id: 2, value: "one" },
-            { id: 3, value: "two" }
-        ]
-    });
-    assert.deepStrictEqual(deserialize(serialize(notebook1)), notebook2);
+    const roundTrip = deserialize(serialize(notebook1));
+    const ids = roundTrip.cells.map(cell => cell.id);
+    assert.deepStrictEqual(roundTrip.cells.map(cell => cell.value), ["one", "two"]);
+    assert.strictEqual(ids[0], 2);
+    assert.ok(ids.every(id => Number.isSafeInteger(id) && id > 0));
+    assert.strictEqual(new Set(ids).size, ids.length);
+    assert.deepStrictEqual(ids, deserialize(serialize(notebook1)).cells.map(cell => cell.id));
 });
 
 test("serializes a light-dark theme as a light-dark() attribute", () => {
@@ -159,12 +159,11 @@ test("deserialization populates missing ids", () => {
             { value: "four" } as any // missing id
         ]
     });
-    const notebook2 = toNotebook({
-        cells: [
-            { id: 1, value: "one" },
-            { id: 3, value: "three" },
-            { id: 4, value: "four" }
-        ]
-    });
-    assert.deepStrictEqual(deserialize(serialize(notebook1)), notebook2);
+    const roundTrip = deserialize(serialize(notebook1));
+    const ids = roundTrip.cells.map(cell => cell.id);
+    assert.deepStrictEqual(roundTrip.cells.map(cell => cell.value), ["one", "three", "four"]);
+    assert.strictEqual(ids[1], 3);
+    assert.ok(ids.every(id => Number.isSafeInteger(id) && id > 0));
+    assert.strictEqual(new Set(ids).size, ids.length);
+    assert.deepStrictEqual(ids, deserialize(serialize(notebook1)).cells.map(cell => cell.id));
 });

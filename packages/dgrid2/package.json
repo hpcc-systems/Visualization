@@ -44,9 +44,9 @@
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.3",
-        "@types/react": "19.3.0",
+        "@types/react": "19.3.4",
         "@types/react-dom": "19.3.0",
-        "@vitejs/plugin-react": "6.3.0",
+        "@vitejs/plugin-react": "6.3.1",
         "react": "19.3.1",
         "react-data-grid": "7.0.0-beta.64",
         "react-dom": "19.3.1"

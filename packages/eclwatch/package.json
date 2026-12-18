@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/eclwatch",
-    "version": "3.11.7",
+    "version": "3.11.8",
     "description": "hpcc-js - ECL Watch",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -44,9 +44,9 @@
         "@hpcc-js/comms": "^3.23.3",
         "@hpcc-js/dgrid": "^3.11.9",
         "@hpcc-js/graph": "^3.14.5",
-        "@hpcc-js/layout": "^3.9.5",
+        "@hpcc-js/layout": "^3.9.6",
         "@hpcc-js/phosphor": "^3.10.7",
-        "@hpcc-js/timeline": "^3.7.7",
+        "@hpcc-js/timeline": "^3.7.8",
         "@hpcc-js/tree": "^3.5.7",
         "@hpcc-js/util": "^3.8.4"
     },

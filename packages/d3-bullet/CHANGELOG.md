@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.5](https://github.com/hpcc-systems/Visualization/compare/d3-bullet-v2.1.4...d3-bullet-v2.1.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* bump versions (security) ([5c4f8de](https://github.com/hpcc-systems/Visualization/commit/5c4f8de21c50efd718e3985dfca3343b761f0da2))
+
 ## [2.1.4](https://github.com/hpcc-systems/Visualization/compare/d3-bullet-v2.1.3...d3-bullet-v2.1.4) (2026-12-16)
 
 

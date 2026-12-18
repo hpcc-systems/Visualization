@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/other",
-    "version": "3.9.3",
+    "version": "3.9.4",
     "description": "hpcc-js - Viz Other",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -41,7 +41,7 @@
     "dependencies": {
         "@hpcc-js/api": "^3.7.7",
         "@hpcc-js/common": "^3.12.5",
-        "@hpcc-js/layout": "^3.9.5"
+        "@hpcc-js/layout": "^3.9.6"
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.4",

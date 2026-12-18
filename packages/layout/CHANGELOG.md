@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.9.6](https://github.com/hpcc-systems/Visualization/compare/layout-v3.9.5...layout-v3.9.6) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/chart bumped from ^3.11.5 to ^3.11.6
+    * @hpcc-js/d3-legend bumped from ^1.1.4 to ^1.1.5
+
 ## [3.9.5](https://github.com/hpcc-systems/Visualization/compare/layout-v3.9.4...layout-v3.9.5) (2026-12-16)
 
 

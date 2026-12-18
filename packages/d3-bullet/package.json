@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/d3-bullet",
-    "version": "2.1.4",
+    "version": "2.1.5",
     "description": "D3 bullet chart generator",
     "type": "module",
     "main": "./dist/index.umd.cjs",

@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/chart",
-    "version": "3.11.5",
+    "version": "3.11.6",
     "description": "hpcc-js - Viz Chart",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -41,8 +41,8 @@
     "dependencies": {
         "@hpcc-js/api": "^3.7.7",
         "@hpcc-js/common": "^3.12.5",
-        "@hpcc-js/d3-annotation": "^1.1.4",
-        "@hpcc-js/d3-bullet": "^2.1.4",
+        "@hpcc-js/d3-annotation": "^1.1.5",
+        "@hpcc-js/d3-bullet": "^2.1.5",
         "@hpcc-js/util": "^3.8.4"
     },
     "devDependencies": {

@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.38.5](https://github.com/hpcc-systems/Visualization/compare/hpcc-js-v3.38.4...hpcc-js-v3.38.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* bump versions (security) ([5c4f8de](https://github.com/hpcc-systems/Visualization/commit/5c4f8de21c50efd718e3985dfca3343b761f0da2))
+
 ## [3.38.4](https://github.com/hpcc-systems/Visualization/compare/hpcc-js-v3.38.3...hpcc-js-v3.38.4) (2026-12-16)
 
 

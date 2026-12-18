@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.8.10](https://github.com/hpcc-systems/Visualization/compare/composite-v3.8.9...composite-v3.8.10) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/chart bumped from ^3.11.5 to ^3.11.6
+    * @hpcc-js/form bumped from ^3.7.7 to ^3.7.8
+    * @hpcc-js/other bumped from ^3.9.3 to ^3.9.4
+
 ## [3.8.9](https://github.com/hpcc-systems/Visualization/compare/composite-v3.8.8...composite-v3.8.9) (2026-12-16)
 
 

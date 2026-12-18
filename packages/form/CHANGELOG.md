@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.7.8](https://github.com/hpcc-systems/Visualization/compare/form-v3.7.7...form-v3.7.8) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/chart bumped from ^3.11.5 to ^3.11.6
+
 ## [3.7.7](https://github.com/hpcc-systems/Visualization/compare/form-v3.7.6...form-v3.7.7) (2026-12-16)
 
 

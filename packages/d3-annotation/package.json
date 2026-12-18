@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/d3-annotation",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "description": "Local D3 SVG annotation implementation",
     "type": "module",
     "main": "./dist/index.umd.cjs",

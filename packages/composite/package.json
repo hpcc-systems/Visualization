@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/composite",
-    "version": "3.8.9",
+    "version": "3.8.10",
     "description": "hpcc-js - Viz Composite",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -40,12 +40,12 @@
     },
     "dependencies": {
         "@hpcc-js/api": "^3.7.7",
-        "@hpcc-js/chart": "^3.11.5",
+        "@hpcc-js/chart": "^3.11.6",
         "@hpcc-js/common": "^3.12.5",
         "@hpcc-js/dgrid": "^3.11.9",
-        "@hpcc-js/form": "^3.7.7",
+        "@hpcc-js/form": "^3.7.8",
         "@hpcc-js/html": "^3.6.7",
-        "@hpcc-js/other": "^3.9.3",
+        "@hpcc-js/other": "^3.9.4",
         "@hpcc-js/phosphor": "^3.10.7",
         "@hpcc-js/util": "^3.8.4"
     },

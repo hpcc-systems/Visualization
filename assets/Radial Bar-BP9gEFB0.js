@@ -1,2 +1,0 @@
-import{y as e}from"./dist-2peXnWMY.js";new e().target(`target`).columns([`Subject`,`Result`]).data([[`Geography`,75],[`English`,45],[`Math`,98],[`Science`,66]]).valueDomainHigh(100).render();
-//# sourceMappingURL=Radial%20Bar-BP9gEFB0.js.map

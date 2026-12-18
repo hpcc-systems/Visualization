@@ -1,0 +1,2 @@
+import{ut as e}from"./dist-D7kMASDn.js";import{b as t}from"./dist-CRcMVrD0.js";import{t as n}from"./d3-random-B41tayvf.js";var r=n(200,80),i=n(200,80),a=e(200).map(function(){return[r(),i()]});new t().target(`target`).columns([`X`,`Y`]).data(a).xAxisType(`linear`).yAxisType(`linear`).render();
+//# sourceMappingURL=Scatter-C1BRs_pC.js.map

@@ -1,0 +1,2 @@
+import{o as e}from"./dist-BNqW9i_W.js";import{i as t}from"./browser-aG8Ala8e.js";new t({baseUrl:`https://api.pushshift.io/`,type:`get`}).send(`reddit/search/submission/`,{subreddit:`askreddit`,sort:`desc`,sort_type:`created_utc`,size:`5`}).then(t=>{new e().target(`target`).json(t).render()}).catch(e=>{console.error(e)});
+//# sourceMappingURL=Connection-BcRwLRb0.js.map

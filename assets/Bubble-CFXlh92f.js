@@ -1,0 +1,2 @@
+import{a as e}from"./dist-CRcMVrD0.js";new e().target(`target`).columns([`Subject`,`Result`]).data([[`English`,45],[`Irish`,28],[`Math`,98],[`Geography`,48],[`Science`,82]]).render();
+//# sourceMappingURL=Bubble-CFXlh92f.js.map

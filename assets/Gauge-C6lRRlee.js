@@ -1,2 +1,0 @@
-import{t as e}from"./dist-2peXnWMY.js";var t=new e().target(`target`).title(`My Gauge`).titleDescription(`@hpcc-js/chart`).value(.66).valueDescription(`Main`).showTick(!0).tickValue(.33).tickValueDescription(`Average`).render();setInterval(function(){t.value(Math.random()).tickValue(Math.random()).lazyRender()},3e3);
-//# sourceMappingURL=Gauge-C6lRRlee.js.map

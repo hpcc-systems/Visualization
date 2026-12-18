@@ -1,2 +1,0 @@
-import{m as e}from"./dist-CcC9Ix17.js";new e().target(`target`).centerAddress(`7 Jersey St, Boston, Massachusetts`).useComputedHeading(!0).streetViewControl(!0).streetView(!0).showStreetViewMarker(!1).outdoorStreetViewOnly(!0).render();
-//# sourceMappingURL=StreetView2-z8RUpWNK.js.map

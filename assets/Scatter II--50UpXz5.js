@@ -1,2 +1,0 @@
-import{b as e}from"./dist-2peXnWMY.js";new e().target(`target`).columns([`x`,`y`]).data(Array(200).fill(0).map(e=>[Math.random(),Math.random()])).xAxisType(`linear`).render();
-//# sourceMappingURL=Scatter%20II--50UpXz5.js.map

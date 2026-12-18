@@ -31,13 +31,15 @@
         "gen-types": "tsc --project tsconfig.json",
         "build": "run-p gen-types bundle",
         "lint": "eslint ./src",
-        "test": "vitest run"
+        "test": "vitest run",
+        "update": "npx --yes npm-check-updates -u -t minor",
+        "update-major": "npx --yes npm-check-updates -u"
     },
     "devDependencies": {
         "@hpcc-js/vite-plugins": "^1.5.4",
         "@types/d3-selection": "3.0.14",
-        "d3-dispatch": "3.0.1",
-        "d3-selection": "3.0.0"
+        "d3-dispatch": "3.0.2",
+        "d3-selection": "3.0.1"
     },
     "repository": {
         "type": "git",

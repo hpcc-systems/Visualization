@@ -47,7 +47,7 @@
     "devDependencies": {
         "@eslint/js": "10.0.1",
         "@typescript-eslint/parser": "8.76.0",
-        "@typescript/native": "npm:typescript@7.0.2",
+        "@typescript/native": "npm:typescript@7.1.2",
         "@vitest/browser": "5.1.2",
         "@vitest/browser-playwright": "5.1.2",
         "@vitest/coverage-v8": "5.1.2",
@@ -58,7 +58,7 @@
         "jiti": "2.7.0",
         "lerna": "10.1.3",
         "npm-run-all": "4.1.5",
-        "playwright": "1.66.0",
+        "playwright": "1.66.1",
         "rimraf": "6.1.5",
         "typescript": "npm:@typescript/typescript6@6.0.2",
         "typescript-eslint": "8.76.0",
@@ -71,12 +71,13 @@
     "overrides": {
         "esbuild": "0.28.2",
         "minimatch": "11.0.13",
+        "node-html-parser": "9.0.22",
         "npm-packlist": "11.3.2",
         "semver": "7.8.6",
         "tar": "8.1.9",
         "undici": "7.30.5",
         "vitepress": {
-            "vite": "7.3.7"
+            "vite": "7.3.8"
         }
     },
     "repository": {

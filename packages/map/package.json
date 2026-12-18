@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/map",
-    "version": "3.10.5",
+    "version": "3.10.6",
     "description": "hpcc-js - Viz Map",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -44,8 +44,8 @@
         "@hpcc-js/api": "^3.7.7",
         "@hpcc-js/common": "^3.12.5",
         "@hpcc-js/graph": "^3.14.5",
-        "@hpcc-js/layout": "^3.9.5",
-        "@hpcc-js/other": "^3.9.3",
+        "@hpcc-js/layout": "^3.9.6",
+        "@hpcc-js/other": "^3.9.4",
         "@hpcc-js/util": "^3.8.4"
     },
     "devDependencies": {

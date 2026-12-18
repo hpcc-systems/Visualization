@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/form",
-    "version": "3.7.7",
+    "version": "3.7.8",
     "description": "hpcc-js - Viz Form",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -40,7 +40,7 @@
     },
     "dependencies": {
         "@hpcc-js/api": "^3.7.7",
-        "@hpcc-js/chart": "^3.11.5",
+        "@hpcc-js/chart": "^3.11.6",
         "@hpcc-js/common": "^3.12.5"
     },
     "devDependencies": {

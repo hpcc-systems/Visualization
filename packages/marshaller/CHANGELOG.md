@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.6.12](https://github.com/hpcc-systems/Visualization/compare/marshaller-v3.6.11...marshaller-v3.6.12) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/chart bumped from ^3.11.5 to ^3.11.6
+    * @hpcc-js/composite bumped from ^3.8.9 to ^3.8.10
+    * @hpcc-js/form bumped from ^3.7.7 to ^3.7.8
+    * @hpcc-js/layout bumped from ^3.9.5 to ^3.9.6
+    * @hpcc-js/map bumped from ^3.10.5 to ^3.10.6
+    * @hpcc-js/other bumped from ^3.9.3 to ^3.9.4
+
 ## [3.6.11](https://github.com/hpcc-systems/Visualization/compare/marshaller-v3.6.10...marshaller-v3.6.11) (2026-12-16)
 
 

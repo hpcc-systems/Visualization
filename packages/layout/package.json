@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/layout",
-    "version": "3.9.5",
+    "version": "3.9.6",
     "description": "hpcc-js - Viz Layout",
     "type": "module",
     "main": "./dist/index.umd.cjs",
@@ -40,9 +40,9 @@
     },
     "dependencies": {
         "@hpcc-js/api": "^3.7.7",
-        "@hpcc-js/chart": "^3.11.5",
+        "@hpcc-js/chart": "^3.11.6",
         "@hpcc-js/common": "^3.12.5",
-        "@hpcc-js/d3-legend": "^1.1.4",
+        "@hpcc-js/d3-legend": "^1.1.5",
         "@hpcc-js/dgrid2": "^3.9.7",
         "@hpcc-js/util": "^3.8.4"
     },

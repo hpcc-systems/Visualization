@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.11.6](https://github.com/hpcc-systems/Visualization/compare/chart-v3.11.5...chart-v3.11.6) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/d3-annotation bumped from ^1.1.4 to ^1.1.5
+    * @hpcc-js/d3-bullet bumped from ^2.1.4 to ^2.1.5
+
 ## [3.11.5](https://github.com/hpcc-systems/Visualization/compare/chart-v3.11.4...chart-v3.11.5) (2026-12-16)
 
 

@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.11.8](https://github.com/hpcc-systems/Visualization/compare/eclwatch-v3.11.7...eclwatch-v3.11.8) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/layout bumped from ^3.9.5 to ^3.9.6
+    * @hpcc-js/timeline bumped from ^3.7.7 to ^3.7.8
+
 ## [3.11.7](https://github.com/hpcc-systems/Visualization/compare/eclwatch-v3.11.6...eclwatch-v3.11.7) (2026-12-16)
 
 

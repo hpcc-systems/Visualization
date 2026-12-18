@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.9.4](https://github.com/hpcc-systems/Visualization/compare/other-v3.9.3...other-v3.9.4) (2026-12-18)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/layout bumped from ^3.9.5 to ^3.9.6
+
 ## [3.9.3](https://github.com/hpcc-systems/Visualization/compare/other-v3.9.2...other-v3.9.3) (2026-12-16)
 
 

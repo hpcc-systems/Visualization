@@ -5,6 +5,8 @@ import { React, render, LabelledRect } from "@hpcc-js/react";
 
 export type IGanttData = [string, number, number, any?];
 
+type RenderedGanttData = IGanttData & { that?: SVGGElement; props?: { width: number } };
+
 export interface IRangeOptions {
     rangePadding: number;
     fontFamily: string;
@@ -385,6 +387,10 @@ export class ReactGantt extends SVGZoomWidget {
         this._tooltip.target(null);
         super.exit(domNode, element);
     }
+    private renderedRangeWidth(width: number, scale = 1): number {
+        return Math.max(width - 2 * (this._rangeOptions.strokeWidth ?? 0), Math.max(this.smallestRangeWidth(), 1) / scale);
+    }
+
     renderRangeElement(d, i, transformEach = false, options: any = {}, seriesKey?: string) {
         const borderOffset1 = options.strokeWidth;
         const borderOffset2 = borderOffset1 * 2;
@@ -392,6 +398,7 @@ export class ReactGantt extends SVGZoomWidget {
         let endX;
         const x = isNaN(this._transform.x) ? 0 : this._transform.x;
         const k = isNaN(this._transform.k) ? 1 : this._transform.k;
+        const scaleAll = this.renderMode() === "scale-all";
         let b;
         const bucketHeight = this.bucketHeight();
         d.that.setAttribute("data-series", seriesKey);
@@ -420,7 +427,7 @@ export class ReactGantt extends SVGZoomWidget {
                 ...d[3],
                 text: d[0]
             };
-            d.props.width = (endX - d.x) / k;
+            d.props.width = (endX - d.x) / (scaleAll ? 1 : k);
         } else {
             d.x = this._interpolateX(d[1]) * k;
             endX = this._interpolateX(d[2]) * k;
@@ -432,6 +439,7 @@ export class ReactGantt extends SVGZoomWidget {
             d.x += x;
             d.props.width *= k;
         }
+        d.props.width = this.renderedRangeWidth(d.props.width, scaleAll ? k : 1) + borderOffset2;
         d.props.height = bucketHeight;
         if (seriesKey === undefined && this._buckets.bucketScale < 1) {
             d.props.height = this._buckets.bucketScale * bucketHeight;
@@ -445,7 +453,6 @@ export class ReactGantt extends SVGZoomWidget {
         d.y += borderOffset1;
         d.props.width -= borderOffset2;
         d.props.height -= borderOffset2;
-        d.props.width = d.props.width < 1 ? 1 : d.props.width;
         d.props.height = d.props.height < 1 ? 1 : d.props.height;
 
         let text = this.truncateText(d.props.text, d.props.width - padding, this._maxFontScale);
@@ -512,26 +519,24 @@ export class ReactGantt extends SVGZoomWidget {
                 }
             }
         }
-        switch (this.renderMode()) {
-            case "scale-all":
-                this._zoomScale = transform.k;
-                this._zoomTranslate = [transform.x, 0];
-                this._zoomG.attr("transform", `translate(${transform.x} ${0})scale(${transform.k} 1)`);
-                break;
-            default:
-                const options = this._rangeOptions;
-                this.data().forEach((d, i) => {
-                    if (this._color_idx > -1) {
-                        options.fill = d[this._color_idx];
-                    }
-                    if (this._series_idx > -1) {
-                        const seriesKey = d[this._series_idx];
-                        this.renderRangeElement(d, i, true, options, seriesKey);
-                    } else {
-                        this.renderRangeElement(d, i, true, options);
-                    }
-                });
+        const scaleAll = this.renderMode() === "scale-all";
+        if (scaleAll) {
+            this._zoomScale = transform.k;
+            this._zoomTranslate = [transform.x, 0];
+            this._zoomG.attr("transform", `translate(${transform.x} ${0})scale(${transform.k} 1)`);
         }
+        const options = this._rangeOptions;
+        this.data().forEach((d: RenderedGanttData, i) => {
+            // Rows may not have been drawn yet when the first zoom event arrives.
+            if (!d.that) return;
+            if (scaleAll) {
+                const width = this._interpolateX(d[2]) - this._interpolateX(d[1]);
+                // Other ranges scale with their parent; only minimum-width changes need a redraw.
+                if (d.props?.width === this.renderedRangeWidth(width, transform.k)) return;
+            }
+            const seriesKey = this._series_idx > -1 ? d[this._series_idx] : undefined;
+            this.renderRangeElement(d, i, !scaleAll, options, seriesKey);
+        });
 
         this.zoomedHook(transform);
     }
@@ -765,7 +770,7 @@ ReactGantt.prototype.publish("fontFamily", null, "string", "Font family within r
 ReactGantt.prototype.publish("fontSize", 10, "number", "Size of font within range rectangle (pixels)");
 ReactGantt.prototype.publish("rangeFontColor", "#ecf0f1", "html-color", "rangeFontColor");
 ReactGantt.prototype.publish("overlapTolerence", 2, "number", "overlapTolerence");
-ReactGantt.prototype.publish("smallestRangeWidth", 10, "number", "Width of the shortest range (pixels)");
+ReactGantt.prototype.publish("smallestRangeWidth", 1, "number", "Minimum on-screen width of a range (pixels), so zero-length ranges stay visible");
 ReactGantt.prototype.publish("bucketHeight", 100, "number", "Max height of range element (pixels)");
 ReactGantt.prototype.publish("gutter", 2, "number", "Space between range buckets (pixels)");
 ReactGantt.prototype.publish("maxZoom", 16, "number", "Maximum zoom");

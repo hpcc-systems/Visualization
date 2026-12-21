@@ -195,6 +195,68 @@ export interface ITimeElapsed {
     finish: string;
 }
 
+export interface IStateHistoryEntry {
+    /** State name, e.g. "Running" (the platform statistic name without its "WhenState" prefix). */
+    state: string;
+    /** Exact time the workunit entered the state, in microseconds since the Unix epoch. */
+    whenUs: number;
+    /** `whenUs` as a Date (millisecond precision). */
+    when: Date;
+}
+
+const WHEN_STATE_PREFIX = "WhenState";
+
+/**
+ * Extracts the workunit state history from the raw (not normalized) scopes of a WUDetails response.
+ *
+ * The history lives in the global scope as repeated "WhenState<State>" timestamp properties, so the same
+ * name can legitimately occur several times.  Entries are ordered by time (ties keep server order).
+ * The result is empty if the response did not include global scope statistics with raw values.
+ */
+export function extractStateHistory(scopes: WsWorkunits.Scope[]): IStateHistoryEntry[] {
+    const retVal: IStateHistoryEntry[] = [];
+    for (const scope of scopes) {
+        if (scope.ScopeName || (scope.ScopeType && scope.ScopeType !== "global")) continue;
+        for (const prop of scope.Properties?.Property ?? []) {
+            if (!prop.Name?.startsWith(WHEN_STATE_PREFIX) || (prop.Measure && prop.Measure !== "ts")) continue;
+            const whenUs = Number(prop.RawValue);
+            if (prop.RawValue === undefined || prop.RawValue === "" || !Number.isFinite(whenUs)) continue;
+            retVal.push({ state: prop.Name.slice(WHEN_STATE_PREFIX.length), whenUs, when: new Date(whenUs / 1000) });
+        }
+    }
+    return retVal.sort((l, r) => l.whenUs - r.whenUs);
+}
+
+export interface IStateInterval {
+    /** State name, e.g. "Running". */
+    state: string;
+    /** Microseconds since the Unix epoch. */
+    startUs: number;
+    endUs: number;
+    /** `endUs - startUs`, never negative. */
+    durationUs: number;
+    /** True for the final interval of a workunit that is not yet complete; its end is `now`. */
+    open: boolean;
+}
+
+/**
+ * Converts a state history into one interval per entry, each ending where the next begins.
+ *
+ * The last interval ends at `nowUs` while the workunit is incomplete (`open`), otherwise it has zero length
+ * (the workunit stays in its final state).  Ties give zero-length intervals and a `nowUs` earlier than the
+ * last entry (clock skew) is clamped, so durations are never negative.
+ */
+export function toStateIntervals(history: IStateHistoryEntry[], opts: { complete: boolean, nowUs?: number }): IStateInterval[] {
+    const nowUs = opts.nowUs ?? Date.now() * 1000;
+    return history.map((entry, i) => {
+        const next = history[i + 1];
+        const isLast = !next;
+        const open = isLast && !opts.complete;
+        const endUs = Math.max(entry.whenUs, next ? next.whenUs : open ? nowUs : entry.whenUs);
+        return { state: entry.state, startUs: entry.whenUs, endUs, durationUs: endUs - entry.whenUs, open };
+    });
+}
+
 export type WorkunitEvents = "completed" | StateEvents;
 export type UWorkunitState = WsWorkunits.ECLWorkunit & WsWorkunits.Workunit & WsSMC.ActiveWorkunit & IWorkunit & IDebugWorkunit;
 export type IWorkunitState = WsWorkunits.ECLWorkunit | WsWorkunits.Workunit | WsSMC.ActiveWorkunit | IWorkunit | IDebugWorkunit;
@@ -666,6 +728,33 @@ export class Workunit extends StateObject<UWorkunitState, IWorkunitState> implem
         });
     }
 
+    /** `fetchStateHistory()` as intervals; see `toStateIntervals`.  Call after the workunit state is current. */
+    fetchStateIntervals(nowUs?: number): Promise<IStateInterval[]> {
+        return this.fetchStateHistory().then(history => toStateIntervals(history, { complete: this.isComplete() || this.StateID === WUStateID.Archived, nowUs }));
+    }
+
+    /**
+     * Ordered list of the workunit's state transitions, including repeated states (e.g. Blocked/Running cycles).
+     * Requires a server that records state history; older servers return an empty list.
+     */
+    fetchStateHistory(): Promise<IStateHistoryEntry[]> {
+        return this.fetchDetailsRaw({
+            ScopeFilter: {
+                MaxDepth: 1,
+                ScopeTypes: ["global"]
+            },
+            PropertiesToReturn: {
+                AllStatistics: true
+            },
+            PropertyOptions: {
+                IncludeName: true,
+                IncludeRawValue: true,
+                IncludeMeasure: true,
+                IncludeFormatted: false
+            }
+        }).then(extractStateHistory);
+    }
+
     fetchServiceNames(): Promise<string[]> {
         return this.WUInfo({ IncludeServiceNames: true }).then(() => {
             return this.ServiceNames?.Item;
@@ -839,9 +928,14 @@ export class Workunit extends StateObject<UWorkunitState, IWorkunitState> implem
         };
     }
 
-    fetchDetailsNormalized(request: RecursivePartial<WsWorkunits.WUDetails> = {}): Promise<{ meta: WsWorkunits.WUDetailsMetaResponse, columns: { [id: string]: any }, data: IScope[] }> {
+    /**
+     * `stateHistory` is derived from the same response (no extra request); it is empty unless the request
+     * returned the global scope's statistics with raw values.
+     */
+    fetchDetailsNormalized(request: RecursivePartial<WsWorkunits.WUDetails> = {}): Promise<{ meta: WsWorkunits.WUDetailsMetaResponse, columns: { [id: string]: any }, data: IScope[], stateHistory: IStateHistoryEntry[] }> {
         return Promise.all([this.fetchDetailsMeta(), this.fetchDetailsRaw(request)]).then(promises => {
-            return this.normalizeDetails(promises[0], promises[1]);
+            const stateHistory = extractStateHistory(promises[1]);
+            return { ...this.normalizeDetails(promises[0], promises[1]), stateHistory };
         });
     }
 

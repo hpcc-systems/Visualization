@@ -63,15 +63,13 @@ export class ReactAxisGanttSeries extends Border2 {
         const h = this.height();
 
         const axisHeight = this.axisHeight(); //TODO: Dynamic scaling to allow for small resolutions?
-        const topHeight = this.showTop() ? axisHeight : 0;
-        const contentHeight = h - topHeight - axisHeight;
+        const contentHeight = (h - (axisHeight * 2));
 
         this.bottomHeight(axisHeight);
 
-        this._topAxis.visible(this.showTop());
         this._topWA.resize({
             width: w,
-            height: topHeight
+            height: axisHeight
         });
         this._centerWA.resize({
             width: w,
@@ -136,9 +134,6 @@ export class ReactAxisGanttSeries extends Border2 {
     }
 
     update(domNode, element) {
-        if (this._topAxis.visible() !== this.showTop()) {
-            this.resizeWrappers();
-        }
         super.update(domNode, element);
         this._topAxis.tickFormat(this.tickFormat()).render();
         this._bottomAxis.tickFormat(this.tickFormat()).render();
@@ -248,7 +243,7 @@ export interface ReactAxisGanttSeries {
 ReactAxisGanttSeries.prototype.publish("tickFormat", null, "string", "Format rule applied to axis tick labels", undefined, { optional: true });
 ReactAxisGanttSeries.prototype.publish("axisHeight", 22, "number", "Height of axes (pixels)");
 ReactAxisGanttSeries.prototype.publish("overlapTolerence", 2, "number", "overlapTolerence");
-ReactAxisGanttSeries.prototype.publishProxy("smallestRangeWidth", "_gantt");
+ReactAxisGanttSeries.prototype.publish("smallestRangeWidth", 10, "number", "Width of the shortest range (pixels)");
 ReactAxisGanttSeries.prototype.publish("axisFontSize", null, "number", "Font size of axis tick labels");
 ReactAxisGanttSeries.prototype.publish("axisFontFamily", null, "string", "Font family of axis tick labels");
 ReactAxisGanttSeries.prototype.publish("axisTickLength", null, "number", "Length of axis ticks");

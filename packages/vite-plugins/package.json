@@ -1,6 +1,6 @@
 {
     "name": "@hpcc-js/vite-plugins",
-    "version": "1.5.3",
+    "version": "1.5.4",
     "description": "Various vite plugins",
     "type": "module",
     "exports": {
@@ -41,7 +41,7 @@
         "update-major": "npx --yes npm-check-updates -u"
     },
     "dependencies": {
-        "vite": "8.3.8",
+        "vite": "8.4.4",
         "vite-plugin-css-injected-by-js": "5.0.3"
     },
     "peerDependencies": {
@@ -49,8 +49,8 @@
         "vite": ">=6"
     },
     "devDependencies": {
-        "@vitest/browser-playwright": "5.1.0",
-        "vitest": "5.1.0"
+        "@vitest/browser-playwright": "5.1.2",
+        "vitest": "5.1.2"
     },
     "keywords": [
         "vite-plugin",

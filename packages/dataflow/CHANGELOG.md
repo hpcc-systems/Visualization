@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [9.8.7](https://github.com/hpcc-systems/Visualization/compare/dataflow-v9.8.6...dataflow-v9.8.7) (2026-12-16)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [9.8.6](https://github.com/hpcc-systems/Visualization/compare/dataflow-v9.8.5...dataflow-v9.8.6) (2026-11-16)
 
 

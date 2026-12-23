@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.23.3](https://github.com/hpcc-systems/Visualization/compare/comms-v3.23.2...comms-v3.23.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @hpcc-js/util bumped from ^3.8.3 to ^3.8.4
+  * devDependencies
+    * @hpcc-js/ddl-shim bumped from ^3.5.6 to ^3.5.7
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [3.23.2](https://github.com/hpcc-systems/Visualization/compare/comms-v3.23.1...comms-v3.23.2) (2026-11-16)
 
 

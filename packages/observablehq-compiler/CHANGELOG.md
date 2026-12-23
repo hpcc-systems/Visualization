@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.12.6](https://github.com/hpcc-systems/Visualization/compare/observablehq-compiler-v3.12.5...observablehq-compiler-v3.12.6) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [3.12.5](https://github.com/hpcc-systems/Visualization/compare/observablehq-compiler-v3.12.4...observablehq-compiler-v3.12.5) (2026-11-16)
 
 

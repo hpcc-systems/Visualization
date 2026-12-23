@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "fs";
 import { join, resolve, dirname } from "path";
 import { fileURLToPath } from "url";
 import { glob } from "glob";
-import { parse } from "@typescript-eslint/typescript-estree";
+import { parse } from "@typescript-eslint/parser";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);

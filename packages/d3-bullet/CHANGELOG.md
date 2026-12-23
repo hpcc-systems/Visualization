@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.1.4](https://github.com/hpcc-systems/Visualization/compare/d3-bullet-v2.1.3...d3-bullet-v2.1.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* bump versions (security) ([77bef33](https://github.com/hpcc-systems/Visualization/commit/77bef3306948a4eb0a5522508c8ba1ced9c0a7e5))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @hpcc-js/vite-plugins bumped from ^1.5.3 to ^1.5.4
+
 ## [2.1.3](https://github.com/hpcc-systems/Visualization/compare/d3-bullet-v2.1.2...d3-bullet-v2.1.3) (2026-11-16)
 
 
